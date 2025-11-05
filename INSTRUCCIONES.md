@@ -57,5 +57,5 @@ De esta manera sorteamos el obstaculo que nos planteó Wokwi (ahorrandonos un po
 
 *Diagrama ilustrativo de la arquitectura:*
 
-![Arquitectura del proyecto](./arquitectura.png)
+![Arquitectura del proyecto](./ARQUITECTURA.png)
 
